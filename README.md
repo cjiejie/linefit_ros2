@@ -1,4 +1,4 @@
-# LineFit Ground Segmentation (ROS 2)
+# LineFit Ground Segmentation (ROS 2) for https://github.com/baiyeweiguang/linefit_ground_segmentation_ros2
 
 一个高性能、可在 ROS 2 中实时运行的基于线拟合（LineFit）的点云地面分割库与节点，实现对原始 LiDAR/深度相机点云的地面与障碍物分离。核心算法参考并实现论文《Fast Segmentation of 3D Point Clouds for Ground Vehicles》，在保留精度的同时兼顾工程实用性与易用性。
 
